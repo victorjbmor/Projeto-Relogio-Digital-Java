@@ -12,7 +12,7 @@ public class RelogioController {
 	private final RelogioView view;
 	private Timeline relogio;
 	
-	public RelogioController(RelogioModel model, RelogioView view, Timeline relogio) {
+	public RelogioController(RelogioModel model, RelogioView view) {
 		this.model = model;
 		this.view = view;
 		configurarRelogio();
